@@ -1,7 +1,7 @@
 # Title: MP Min Unbound Format Rules List
-# Version: 202612140127
+# Version: 202612141045
 # Expires: around 1 day
-# Total number of rules = 231524
+# Total number of rules = 231634
 # Below are the links of the adblock rules
 # https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 # https://adaway.org/hosts.txt
@@ -241,7 +241,6 @@ local-zone: "tmadsrv.com" NXDOMAIN
 local-zone: "profitablecpmratenetwork.com" NXDOMAIN
 local-zone: "vidwestxyz.com" NXDOMAIN
 local-zone: "rsptkogqvascs.site" NXDOMAIN
-local-zone: "clk.ourdream.ai" NXDOMAIN
 local-zone: "adsconex.com" NXDOMAIN
 local-zone: "streamvault.top" NXDOMAIN
 local-zone: "twimg.cash" NXDOMAIN
@@ -9332,6 +9331,17 @@ local-zone: "ssp-ad.momento.dev" NXDOMAIN
 local-zone: "adpies.com" NXDOMAIN
 local-zone: "cs02-pps-drcn.dbankcdn.com" NXDOMAIN
 local-zone: "an.facebook.com" NXDOMAIN
+local-zone: "dm.isnssdk.com" NXDOMAIN
+local-zone: "h5.isnssdk.com" NXDOMAIN
+local-zone: "hotapi-va.isnssdk.com" NXDOMAIN
+local-zone: "i.isnssdk.com" NXDOMAIN
+local-zone: "i16-tb.isnssdk.com" NXDOMAIN
+local-zone: "ichannel.isnssdk.com" NXDOMAIN
+local-zone: "imapi-sg.isnssdk.com" NXDOMAIN
+local-zone: "open.isnssdk.com" NXDOMAIN
+local-zone: "pangolin16.isnssdk.com" NXDOMAIN
+local-zone: "tnc16-alisg.isnssdk.com" NXDOMAIN
+local-zone: "tnc16-useast1a.isnssdk.com" NXDOMAIN
 local-zone: "ads.feelingtouch.com" NXDOMAIN
 local-zone: "ad.tencentmusic.com" NXDOMAIN
 local-zone: "ads.iosappsworld.com" NXDOMAIN
@@ -15692,6 +15702,10 @@ local-zone: "adashx4ae.ut.taobao.com" NXDOMAIN
 local-zone: "h-adashx4ae.ut.taobao.com" NXDOMAIN
 local-zone: "audid-api.taobao.com" NXDOMAIN
 local-zone: "analytics.ff.avast.com" NXDOMAIN
+local-zone: "log.isnssdk.com" NXDOMAIN
+local-zone: "log-tb.isnssdk.com" NXDOMAIN
+local-zone: "rtlog.isnssdk.com" NXDOMAIN
+local-zone: "mon.isnssdk.com" NXDOMAIN
 local-zone: "mobile-events.eservice.emarsys.net" NXDOMAIN
 local-zone: "stat.gspaceteam.com" NXDOMAIN
 local-zone: "alexa-mobile-analytics-configuration-prod.s3.amazonaws.com" NXDOMAIN
@@ -22871,7 +22885,6 @@ local-zone: "info.dotvox.com" NXDOMAIN
 local-zone: "info.drawingboard.com" NXDOMAIN
 local-zone: "info.duncan-parnell.com" NXDOMAIN
 local-zone: "info.dynamictechservices.com" NXDOMAIN
-local-zone: "info.e-tabs.com" NXDOMAIN
 local-zone: "info.eagleinvsys.com" NXDOMAIN
 local-zone: "info.easealert.com" NXDOMAIN
 local-zone: "info.echelonprint.com" NXDOMAIN
@@ -130622,6 +130635,7 @@ local-zone: "abdlnk.com" NXDOMAIN
 local-zone: "abdncdbuocpvf.space" NXDOMAIN
 local-zone: "abedfufmbzbyp.space" NXDOMAIN
 local-zone: "abedhoneycastle.com" NXDOMAIN
+local-zone: "abeikdndnpvzw.online" NXDOMAIN
 local-zone: "abelestheca.com" NXDOMAIN
 local-zone: "abenergy.org" NXDOMAIN
 local-zone: "abergkxsuhitc.website" NXDOMAIN
@@ -131343,6 +131357,7 @@ local-zone: "agathisdented.com" NXDOMAIN
 local-zone: "agattlaidvkmm.website" NXDOMAIN
 local-zone: "agavstdlunmyb.website" NXDOMAIN
 local-zone: "agbmkhorbeeqf.space" NXDOMAIN
+local-zone: "agccrsrygkkxq.website" NXDOMAIN
 local-zone: "agcdn.com" NXDOMAIN
 local-zone: "agcuhgtnsyfds.online" NXDOMAIN
 local-zone: "agdbaltzyo.com" NXDOMAIN
@@ -131608,6 +131623,7 @@ local-zone: "alkbztuvuctbn.online" NXDOMAIN
 local-zone: "alkhwvzuifbeu.website" NXDOMAIN
 local-zone: "alkjwptwpvwzd.site" NXDOMAIN
 local-zone: "alkpuzaghtfoc.website" NXDOMAIN
+local-zone: "alkumanrrhoxp.website" NXDOMAIN
 local-zone: "allabc.com" NXDOMAIN
 local-zone: "alldatenow.com" NXDOMAIN
 local-zone: "allegianceenableselfish.com" NXDOMAIN
@@ -131889,6 +131905,7 @@ local-zone: "apansudigytcy.online" NXDOMAIN
 local-zone: "apatheticformingalbeit.com" NXDOMAIN
 local-zone: "apazigvkhkups.online" NXDOMAIN
 local-zone: "apbvtaxfigjsj.online" NXDOMAIN
+local-zone: "apcfuuedvrbsb.site" NXDOMAIN
 local-zone: "apcognesykiyw.website" NXDOMAIN
 local-zone: "apdcpfgctvewj.space" NXDOMAIN
 local-zone: "apewirelessdiscard.com" NXDOMAIN
@@ -132388,7 +132405,6 @@ local-zone: "awiikkjgstrym.online" NXDOMAIN
 local-zone: "awjvkqtpixelu.space" NXDOMAIN
 local-zone: "awkzelrfgaudx.space" NXDOMAIN
 local-zone: "awlatdaxts.in" NXDOMAIN
-local-zone: "awlfrbjccf.com" NXDOMAIN
 local-zone: "awltzbrmwmzlf.site" NXDOMAIN
 local-zone: "awmbed.com" NXDOMAIN
 local-zone: "awmdelivery.com" NXDOMAIN
@@ -132509,6 +132525,7 @@ local-zone: "azmexngawjzhx.space" NXDOMAIN
 local-zone: "aznapoz.info" NXDOMAIN
 local-zone: "azoogleads.com" NXDOMAIN
 local-zone: "azoximematapi.com" NXDOMAIN
+local-zone: "azqlpqdqftmdyc.com" NXDOMAIN
 local-zone: "azqzdzdczrcxn.space" NXDOMAIN
 local-zone: "azskk.com" NXDOMAIN
 local-zone: "aztciboopxfhe.site" NXDOMAIN
@@ -133000,6 +133017,7 @@ local-zone: "bhwgdvpavsfzw.site" NXDOMAIN
 local-zone: "bhwkyiddqyole.space" NXDOMAIN
 local-zone: "bhzpqpxidbsho.site" NXDOMAIN
 local-zone: "biancasunlit.com" NXDOMAIN
+local-zone: "biaofopdakxok.space" NXDOMAIN
 local-zone: "biarhejukhyrf.space" NXDOMAIN
 local-zone: "biaxalwoibe.com" NXDOMAIN
 local-zone: "bibrhubxbyyfq.site" NXDOMAIN
@@ -133409,6 +133427,7 @@ local-zone: "boothmythevergreen.com" NXDOMAIN
 local-zone: "bootingunpickedusable.com" NXDOMAIN
 local-zone: "bootstraplugin.com" NXDOMAIN
 local-zone: "bootyregisteredcleared.com" NXDOMAIN
+local-zone: "bopwraegbxkbo.website" NXDOMAIN
 local-zone: "boqzpzzvazeke.space" NXDOMAIN
 local-zone: "bordermotivation.com" NXDOMAIN
 local-zone: "boreaddingobserve.com" NXDOMAIN
@@ -133498,6 +133517,7 @@ local-zone: "bpvoctpvauvyv.website" NXDOMAIN
 local-zone: "bqaijuqtjwpbf.website" NXDOMAIN
 local-zone: "bqbwvfofginwp.online" NXDOMAIN
 local-zone: "bqenzxdijbdov.space" NXDOMAIN
+local-zone: "bqerwdkiqxxdm.online" NXDOMAIN
 local-zone: "bqglwzsuxvfsr.space" NXDOMAIN
 local-zone: "bqguxfqlaerbi.site" NXDOMAIN
 local-zone: "bqifheyrsbgqa.site" NXDOMAIN
@@ -133768,6 +133788,7 @@ local-zone: "buiimifrliflc.website" NXDOMAIN
 local-zone: "buildnaq91.site" NXDOMAIN
 local-zone: "buildsstate.com" NXDOMAIN
 local-zone: "builtinintriguingchained.com" NXDOMAIN
+local-zone: "buipdqpvktahj.site" NXDOMAIN
 local-zone: "bujcnegdeblpz.space" NXDOMAIN
 local-zone: "bujjjyrrhddua.site" NXDOMAIN
 local-zone: "bukusukses.com" NXDOMAIN
@@ -135178,6 +135199,7 @@ local-zone: "cosshencoital.com" NXDOMAIN
 local-zone: "cosystraight.com" NXDOMAIN
 local-zone: "coticoffee.com" NXDOMAIN
 local-zone: "cotrck.com" NXDOMAIN
+local-zone: "cotvmawjmntnu.site" NXDOMAIN
 local-zone: "cotxriwmudsth.website" NXDOMAIN
 local-zone: "cotypuetvyooy.site" NXDOMAIN
 local-zone: "coucalhidated.com" NXDOMAIN
@@ -135802,6 +135824,7 @@ local-zone: "danggorilla.qpon" NXDOMAIN
 local-zone: "dantaradiohd.net" NXDOMAIN
 local-zone: "dantbritingd.club" NXDOMAIN
 local-zone: "daobaalzioctx.online" NXDOMAIN
+local-zone: "daokydmvoypdo.website" NXDOMAIN
 local-zone: "daoxwweomcsvt.site" NXDOMAIN
 local-zone: "daphnews.com" NXDOMAIN
 local-zone: "dapxugkmfcdds.website" NXDOMAIN
@@ -136218,6 +136241,7 @@ local-zone: "dgmmntcknzljy.space" NXDOMAIN
 local-zone: "dgoldsaidthewal.org" NXDOMAIN
 local-zone: "dgoynwlmoxgsx.space" NXDOMAIN
 local-zone: "dgtsowpvnhodi.site" NXDOMAIN
+local-zone: "dgualkmdqybme.site" NXDOMAIN
 local-zone: "dguveltqwkzyg.online" NXDOMAIN
 local-zone: "dguvjpegbqawv.online" NXDOMAIN
 local-zone: "dgvhzcxksncni.website" NXDOMAIN
@@ -136530,6 +136554,7 @@ local-zone: "dlljdeyjgojxf.website" NXDOMAIN
 local-zone: "dlmqollvcjktz.online" NXDOMAIN
 local-zone: "dlmtmxsrkfxjh.online" NXDOMAIN
 local-zone: "dlowktdzuxjcp.space" NXDOMAIN
+local-zone: "dlphashzfgqho.online" NXDOMAIN
 local-zone: "dlqetfcxdfzxr.online" NXDOMAIN
 local-zone: "dltawrvjtzizg.site" NXDOMAIN
 local-zone: "dlvakopvbuiwi.website" NXDOMAIN
@@ -136608,6 +136633,7 @@ local-zone: "dobbyporn.com" NXDOMAIN
 local-zone: "dobrhoovkxoru.website" NXDOMAIN
 local-zone: "dobsonabduces.click" NXDOMAIN
 local-zone: "dobzrojnergly.space" NXDOMAIN
+local-zone: "docinddbqgawl.site" NXDOMAIN
 local-zone: "doctrinekettleworsening.com" NXDOMAIN
 local-zone: "doctusflaxman.com" NXDOMAIN
 local-zone: "dodderytactite.com" NXDOMAIN
@@ -136727,6 +136753,7 @@ local-zone: "dpvowksnrdhxv.site" NXDOMAIN
 local-zone: "dpylesvzwtxpl.site" NXDOMAIN
 local-zone: "dqbskbox.com" NXDOMAIN
 local-zone: "dqcciibtvbsqq.online" NXDOMAIN
+local-zone: "dqcikjhmmppxj.website" NXDOMAIN
 local-zone: "dqciuftqqizon.website" NXDOMAIN
 local-zone: "dqcnhcmiaosjv.online" NXDOMAIN
 local-zone: "dqdifcoeiohsu.online" NXDOMAIN
@@ -136911,6 +136938,7 @@ local-zone: "duenschdgoplh.online" NXDOMAIN
 local-zone: "duepose.com" NXDOMAIN
 local-zone: "dufixen.com" NXDOMAIN
 local-zone: "dugzikkif.in" NXDOMAIN
+local-zone: "duhjtdchwimyc.website" NXDOMAIN
 local-zone: "duhkxehelalch.store" NXDOMAIN
 local-zone: "dujmhxypzptan.space" NXDOMAIN
 local-zone: "dukerationpecial.com" NXDOMAIN
@@ -137049,6 +137077,7 @@ local-zone: "dzripxtbkhvug.site" NXDOMAIN
 local-zone: "dztbligstyiej.online" NXDOMAIN
 local-zone: "dztvugxbghvdo.space" NXDOMAIN
 local-zone: "dzyuqtbjjtfpg.site" NXDOMAIN
+local-zone: "dzyybvrysqoot.space" NXDOMAIN
 local-zone: "e2483707fc.com" NXDOMAIN
 local-zone: "e2ertt.com" NXDOMAIN
 local-zone: "e4d190f9dd.com" NXDOMAIN
@@ -137495,6 +137524,7 @@ local-zone: "elelasticalsdebat.org" NXDOMAIN
 local-zone: "elementarysinger.com" NXDOMAIN
 local-zone: "elementsacorncolossal.com" NXDOMAIN
 local-zone: "elemoltwigful.com" NXDOMAIN
+local-zone: "elepaiochaum.click" NXDOMAIN
 local-zone: "elerscxhgclau.site" NXDOMAIN
 local-zone: "elerxbfwrkwnb.site" NXDOMAIN
 local-zone: "elevationhypnotize.com" NXDOMAIN
@@ -138382,7 +138412,6 @@ local-zone: "fdbxvbmowcgxu.space" NXDOMAIN
 local-zone: "fdhaptzvzyukn.space" NXDOMAIN
 local-zone: "fdighyuwxtqpt.website" NXDOMAIN
 local-zone: "fdikpaoxayumd.site" NXDOMAIN
-local-zone: "fdjtuxedlstig.com" NXDOMAIN
 local-zone: "fdkczgxuiugvb.website" NXDOMAIN
 local-zone: "fdmpbqyclruhu.online" NXDOMAIN
 local-zone: "fdpmvwlxjszfv.space" NXDOMAIN
@@ -138689,6 +138718,7 @@ local-zone: "fkhbrnayokikj.site" NXDOMAIN
 local-zone: "fkhqplyxmaafw.space" NXDOMAIN
 local-zone: "fkhwblrosnlrc.space" NXDOMAIN
 local-zone: "fklfsnsaeijok.space" NXDOMAIN
+local-zone: "fknpgxaifiazl.site" NXDOMAIN
 local-zone: "fknxvqwumtbul.space" NXDOMAIN
 local-zone: "fkohxtufsvffz.online" NXDOMAIN
 local-zone: "fkpfgfjmbtacq.space" NXDOMAIN
@@ -138764,7 +138794,6 @@ local-zone: "flourpeacefully.com" NXDOMAIN
 local-zone: "flowpanlive.com" NXDOMAIN
 local-zone: "flowsearch.info" NXDOMAIN
 local-zone: "flowwiththetide.xyz" NXDOMAIN
-local-zone: "flsjfbczfd.com" NXDOMAIN
 local-zone: "flsjgpqtrtzhn.site" NXDOMAIN
 local-zone: "flsrv.net" NXDOMAIN
 local-zone: "flszyuxudrjvl.space" NXDOMAIN
@@ -139563,6 +139592,7 @@ local-zone: "geetecrlxnygu.online" NXDOMAIN
 local-zone: "geezduh.com" NXDOMAIN
 local-zone: "geezlazily.com" NXDOMAIN
 local-zone: "geezyet.com" NXDOMAIN
+local-zone: "gefbsqiqogmur.online" NXDOMAIN
 local-zone: "gefdnapkoycth.online" NXDOMAIN
 local-zone: "gefvrjkgrtfhh.space" NXDOMAIN
 local-zone: "gegqyfewpclyb.site" NXDOMAIN
@@ -139976,6 +140006,7 @@ local-zone: "gnwxaakozhrid.site" NXDOMAIN
 local-zone: "gnxfrlfjfbvel.website" NXDOMAIN
 local-zone: "gnxnfkdgadbkf.online" NXDOMAIN
 local-zone: "gnxnzqkkxetca.online" NXDOMAIN
+local-zone: "gnxxgkdwrasgt.space" NXDOMAIN
 local-zone: "gnxzfqmoyvvjt.website" NXDOMAIN
 local-zone: "gnzfwdxtqbewy.site" NXDOMAIN
 local-zone: "gnzwwetudmvrd.space" NXDOMAIN
@@ -140051,7 +140082,6 @@ local-zone: "goofjuggvnfcr.online" NXDOMAIN
 local-zone: "googie-anaiytics.com" NXDOMAIN
 local-zone: "googleapi.club" NXDOMAIN
 local-zone: "gooierworrit.com" NXDOMAIN
-local-zone: "goolijta.com" NXDOMAIN
 local-zone: "gooloeboonpia.com" NXDOMAIN
 local-zone: "goonutteredconfessed.com" NXDOMAIN
 local-zone: "goosebomb.com" NXDOMAIN
@@ -140093,6 +140123,7 @@ local-zone: "gpawrschgrqzb.space" NXDOMAIN
 local-zone: "gpcasla.org" NXDOMAIN
 local-zone: "gpfihqkvbcifz.space" NXDOMAIN
 local-zone: "gpfrmhkgcruue.online" NXDOMAIN
+local-zone: "gphbgsxsflkmx.website" NXDOMAIN
 local-zone: "gphljspaprvsl.online" NXDOMAIN
 local-zone: "gphnmtjcyivjc.site" NXDOMAIN
 local-zone: "gpiebbxurugod.online" NXDOMAIN
@@ -140805,7 +140836,6 @@ local-zone: "heyhuwldmzxok.online" NXDOMAIN
 local-zone: "heypreceding.com" NXDOMAIN
 local-zone: "heyptsfbxntii.site" NXDOMAIN
 local-zone: "hf5rbejvpwds.com" NXDOMAIN
-local-zone: "hfcnajaiqyz.com" NXDOMAIN
 local-zone: "hfcqcubumdrpp.website" NXDOMAIN
 local-zone: "hfcwirfmfgyzk.site" NXDOMAIN
 local-zone: "hfcxgnrjhudkg.site" NXDOMAIN
@@ -141005,6 +141035,7 @@ local-zone: "hjtpbyachgtvu.online" NXDOMAIN
 local-zone: "hjtzzpfcljcem.site" NXDOMAIN
 local-zone: "hjuapkyglczhp.site" NXDOMAIN
 local-zone: "hjunjixcdjgua.space" NXDOMAIN
+local-zone: "hjwioiajtspxy.online" NXDOMAIN
 local-zone: "hjwmppzycegil.space" NXDOMAIN
 local-zone: "hjxajf.com" NXDOMAIN
 local-zone: "hjyhqbgodfdzg.website" NXDOMAIN
@@ -141059,6 +141090,7 @@ local-zone: "hltgrgqeodrti.site" NXDOMAIN
 local-zone: "hlumreexivler.space" NXDOMAIN
 local-zone: "hlwbjfufqzlwc.site" NXDOMAIN
 local-zone: "hlzz3qt35ko683.rest" NXDOMAIN
+local-zone: "hlzzjtdghrvak.online" NXDOMAIN
 local-zone: "hmbcfccmdpcmg.space" NXDOMAIN
 local-zone: "hmdwkducpuclm.online" NXDOMAIN
 local-zone: "hmdypadvcolcw.space" NXDOMAIN
@@ -141724,9 +141756,11 @@ local-zone: "ieladhfhoiclv.online" NXDOMAIN
 local-zone: "ielhjetsnnsqg.site" NXDOMAIN
 local-zone: "ieliryzgkzlam.website" NXDOMAIN
 local-zone: "iemheyemlbayq.space" NXDOMAIN
+local-zone: "iepkwlbnylkvk.online" NXDOMAIN
 local-zone: "ieqcxgmpwtlrn.site" NXDOMAIN
 local-zone: "ieqtogeunzhjz.site" NXDOMAIN
 local-zone: "ierfncaroqaxp.site" NXDOMAIN
+local-zone: "ierujovtuqyom.website" NXDOMAIN
 local-zone: "ieucnfzhxeedn.website" NXDOMAIN
 local-zone: "ievtzbqsunqwz.space" NXDOMAIN
 local-zone: "ievyixavnjwsf.website" NXDOMAIN
@@ -142652,6 +142686,7 @@ local-zone: "izhpfrxnvucbn.online" NXDOMAIN
 local-zone: "izirjftafazzm.website" NXDOMAIN
 local-zone: "izjbgrgowopaz.space" NXDOMAIN
 local-zone: "izjvndjendqdv.website" NXDOMAIN
+local-zone: "izjvodkymrzkt.site" NXDOMAIN
 local-zone: "izkgpsqkkhnqr.online" NXDOMAIN
 local-zone: "izkxnspcawiil.website" NXDOMAIN
 local-zone: "izmsiyoyzuhlp.space" NXDOMAIN
@@ -142659,6 +142694,7 @@ local-zone: "izmwgtpuaeipn.online" NXDOMAIN
 local-zone: "izngibxwtlvqg.site" NXDOMAIN
 local-zone: "izoqwhzqglzqs.online" NXDOMAIN
 local-zone: "izouraerpncwu.site" NXDOMAIN
+local-zone: "izozvlzewnhhu.online" NXDOMAIN
 local-zone: "izrnvo.com" NXDOMAIN
 local-zone: "izsbohnbjerth.space" NXDOMAIN
 local-zone: "izsgyrfkxylpc.site" NXDOMAIN
@@ -142986,6 +143022,7 @@ local-zone: "jifhntjtfvhvh.online" NXDOMAIN
 local-zone: "jigsawthirsty.com" NXDOMAIN
 local-zone: "jihaxrndufelb.online" NXDOMAIN
 local-zone: "jihpggmcxwapx.online" NXDOMAIN
+local-zone: "jiimrbhkizcrm.online" NXDOMAIN
 local-zone: "jiixihyctjsni.site" NXDOMAIN
 local-zone: "jijolbmikj.in" NXDOMAIN
 local-zone: "jijrafocr.com" NXDOMAIN
@@ -143079,6 +143116,7 @@ local-zone: "jlpuzawkaasxh.site" NXDOMAIN
 local-zone: "jlrgovibptuzp.online" NXDOMAIN
 local-zone: "jlvaxxjzpqavi.online" NXDOMAIN
 local-zone: "jlvhwqtkmttgq.site" NXDOMAIN
+local-zone: "jlwtoqzyazwko.online" NXDOMAIN
 local-zone: "jlyxwjedjferf.online" NXDOMAIN
 local-zone: "jmadyknjxonua.website" NXDOMAIN
 local-zone: "jmapeizllrhna.site" NXDOMAIN
@@ -143218,6 +143256,7 @@ local-zone: "jprutbffhyhgi.space" NXDOMAIN
 local-zone: "jptptukicludh.space" NXDOMAIN
 local-zone: "jpuwjffpkbcjk.online" NXDOMAIN
 local-zone: "jpvijgojgkgyk.online" NXDOMAIN
+local-zone: "jpvudgcumfgff.website" NXDOMAIN
 local-zone: "jpwasxhgyrzjy.online" NXDOMAIN
 local-zone: "jpwcijkiobukr.site" NXDOMAIN
 local-zone: "jpwhcyeqaikoz.site" NXDOMAIN
@@ -143529,6 +143568,7 @@ local-zone: "jyqckbryepksj.site" NXDOMAIN
 local-zone: "jyqoncmjnooia.online" NXDOMAIN
 local-zone: "jyrkylmqqqpla.space" NXDOMAIN
 local-zone: "jyusupfxadswy.site" NXDOMAIN
+local-zone: "jyvefwspvwgpx.site" NXDOMAIN
 local-zone: "jywqcjoelqiza.space" NXDOMAIN
 local-zone: "jywudytmwihee.site" NXDOMAIN
 local-zone: "jyyuzztncaicf.online" NXDOMAIN
@@ -144261,6 +144301,7 @@ local-zone: "kudwviqhujjzc.space" NXDOMAIN
 local-zone: "kudxyhdiidlxa.online" NXDOMAIN
 local-zone: "kuebyeaqklsre.online" NXDOMAIN
 local-zone: "kuffobduumzwl.space" NXDOMAIN
+local-zone: "kufrrdscym.com" NXDOMAIN
 local-zone: "kufvqdstaemar.site" NXDOMAIN
 local-zone: "kugeshuffle.com" NXDOMAIN
 local-zone: "kuichuamultani.cyou" NXDOMAIN
@@ -144397,6 +144438,7 @@ local-zone: "kzahcasbveeyf.online" NXDOMAIN
 local-zone: "kzbmqhucftjkg.space" NXDOMAIN
 local-zone: "kzcueqsoyrjhy.online" NXDOMAIN
 local-zone: "kzdlxsnbeeugv.space" NXDOMAIN
+local-zone: "kzexdeiythuru.space" NXDOMAIN
 local-zone: "kzfnsemcdxxsq.website" NXDOMAIN
 local-zone: "kzfoqrsqubdgi.site" NXDOMAIN
 local-zone: "kzfvmhkubmlyn.online" NXDOMAIN
@@ -144670,6 +144712,7 @@ local-zone: "leavingneedyengaged.com" NXDOMAIN
 local-zone: "leaygtdaemler.online" NXDOMAIN
 local-zone: "lebiutacsvaat.website" NXDOMAIN
 local-zone: "lebmfvnquymym.online" NXDOMAIN
+local-zone: "lebohbqarpnhh.online" NXDOMAIN
 local-zone: "lebqwggilusve.online" NXDOMAIN
 local-zone: "lector-mangas.com" NXDOMAIN
 local-zone: "lectormanga1.com" NXDOMAIN
@@ -145077,6 +145120,7 @@ local-zone: "lnabew.com" NXDOMAIN
 local-zone: "lnbjvhefrwuxh.website" NXDOMAIN
 local-zone: "lnbnitgjuysdk.online" NXDOMAIN
 local-zone: "lndiikqekcqar.space" NXDOMAIN
+local-zone: "lndkfpknvusoh.website" NXDOMAIN
 local-zone: "lndusvdcfllil.website" NXDOMAIN
 local-zone: "lnecjgfxtmyul.online" NXDOMAIN
 local-zone: "lnfqqqnevxuvl.website" NXDOMAIN
@@ -145262,6 +145306,7 @@ local-zone: "lrcleftzsfupw.space" NXDOMAIN
 local-zone: "lrdacssiwbsne.site" NXDOMAIN
 local-zone: "lrewqauvucyws.site" NXDOMAIN
 local-zone: "lrhayaqsckgrw.site" NXDOMAIN
+local-zone: "lrhgxfdxkjhvy.site" NXDOMAIN
 local-zone: "lrhkpzszyrhzl.site" NXDOMAIN
 local-zone: "lrieddklibrbq.space" NXDOMAIN
 local-zone: "lrjejzefyzbac.space" NXDOMAIN
@@ -145694,6 +145739,7 @@ local-zone: "maznsshrpkind.space" NXDOMAIN
 local-zone: "mb-npltfpro.com" NXDOMAIN
 local-zone: "mbacufxdxoqso.site" NXDOMAIN
 local-zone: "mbbtjbdiuhgmo.space" NXDOMAIN
+local-zone: "mbcjgywtfsazh.website" NXDOMAIN
 local-zone: "mbddip.com" NXDOMAIN
 local-zone: "mbdippex.com" NXDOMAIN
 local-zone: "mbgrgkhawfpyo.website" NXDOMAIN
@@ -146033,6 +146079,7 @@ local-zone: "mintaza.xyz" NXDOMAIN
 local-zone: "minunetclose.com" NXDOMAIN
 local-zone: "minutessmiles.com" NXDOMAIN
 local-zone: "mioymlvrhmlsk.online" NXDOMAIN
+local-zone: "miqompwhaaxl.in" NXDOMAIN
 local-zone: "mireapnvztyru.website" NXDOMAIN
 local-zone: "mirifelon.com" NXDOMAIN
 local-zone: "mirlaxmtyjapd.site" NXDOMAIN
@@ -146184,6 +146231,7 @@ local-zone: "mmnzwpegsihfr.site" NXDOMAIN
 local-zone: "mmopzfxoouggx.site" NXDOMAIN
 local-zone: "mmotraffic.com" NXDOMAIN
 local-zone: "mmovjlcfxddfd.online" NXDOMAIN
+local-zone: "mmowzwvzqhnsq.site" NXDOMAIN
 local-zone: "mmpecnkesjkuq.site" NXDOMAIN
 local-zone: "mmqavrxflpqtd.space" NXDOMAIN
 local-zone: "mmqmskaixmdkl.space" NXDOMAIN
@@ -146403,6 +146451,7 @@ local-zone: "mpkfjptigpown.site" NXDOMAIN
 local-zone: "mplcaowqtuisj.site" NXDOMAIN
 local-zone: "mpmlabizlyewq.website" NXDOMAIN
 local-zone: "mpnrs.com" NXDOMAIN
+local-zone: "mpnvbjylbefgf.space" NXDOMAIN
 local-zone: "mpocadpbnevwa.site" NXDOMAIN
 local-zone: "mpocmuaqwgzy.in" NXDOMAIN
 local-zone: "mpokviymzgjmm.online" NXDOMAIN
@@ -146440,6 +146489,7 @@ local-zone: "mqmahmrlkkbwl.website" NXDOMAIN
 local-zone: "mqmxrucqismfp.site" NXDOMAIN
 local-zone: "mqnwlxinqnxeg.website" NXDOMAIN
 local-zone: "mqogbojmfxtpq.space" NXDOMAIN
+local-zone: "mqqxxoxijdqym.space" NXDOMAIN
 local-zone: "mqutibglqfjmq.website" NXDOMAIN
 local-zone: "mqvfeluelrzej.space" NXDOMAIN
 local-zone: "mqwdgnbntkgen.space" NXDOMAIN
@@ -146706,6 +146756,7 @@ local-zone: "mymexpsaqjzfj.site" NXDOMAIN
 local-zone: "mynahsbumpoff.cyou" NXDOMAIN
 local-zone: "mynahsterfez.shop" NXDOMAIN
 local-zone: "mynutraresearch.com" NXDOMAIN
+local-zone: "myocytespas.cfd" NXDOMAIN
 local-zone: "myomayeshiva.cyou" NXDOMAIN
 local-zone: "myoslydhwqeuw.online" NXDOMAIN
 local-zone: "myoyujauhsxzo.online" NXDOMAIN
@@ -147158,6 +147209,7 @@ local-zone: "nikhwlgyrkqld.site" NXDOMAIN
 local-zone: "nikkiexxxads.com" NXDOMAIN
 local-zone: "niktmeeqgvogw.online" NXDOMAIN
 local-zone: "nikybcptwchfx.online" NXDOMAIN
+local-zone: "nilwjugaqnhlu.space" NXDOMAIN
 local-zone: "nimblecontest.com" NXDOMAIN
 local-zone: "nimhuemark.com" NXDOMAIN
 local-zone: "nimrute.com" NXDOMAIN
@@ -147194,6 +147246,7 @@ local-zone: "nitsulquj.com" NXDOMAIN
 local-zone: "niueiqsndsbcz.space" NXDOMAIN
 local-zone: "niwbfegywzijk.space" NXDOMAIN
 local-zone: "niwinn.com" NXDOMAIN
+local-zone: "niwlljybsdhjp.online" NXDOMAIN
 local-zone: "niwooghu.com" NXDOMAIN
 local-zone: "nixagnyzswhct.online" NXDOMAIN
 local-zone: "niyimu.xyz" NXDOMAIN
@@ -147292,6 +147345,7 @@ local-zone: "nmcdn.us" NXDOMAIN
 local-zone: "nmcgokdsitgmj.site" NXDOMAIN
 local-zone: "nmdsxbxarvpuh.online" NXDOMAIN
 local-zone: "nmdthrgpykmpo.website" NXDOMAIN
+local-zone: "nmeraclifaj.in" NXDOMAIN
 local-zone: "nmfglawsleujk.space" NXDOMAIN
 local-zone: "nmgdxeuophsqo.website" NXDOMAIN
 local-zone: "nmgneqqnnbtac.site" NXDOMAIN
@@ -147595,6 +147649,7 @@ local-zone: "ntmchqsdzhtxl.site" NXDOMAIN
 local-zone: "ntmunhlaxbsrp.online" NXDOMAIN
 local-zone: "ntntmjorwgqed.site" NXDOMAIN
 local-zone: "ntobfyzxjkatt.space" NXDOMAIN
+local-zone: "ntobimdmvpmik.site" NXDOMAIN
 local-zone: "ntoftheusysia.info" NXDOMAIN
 local-zone: "ntoftheusysianedt.info" NXDOMAIN
 local-zone: "ntreqriypgoef.online" NXDOMAIN
@@ -148066,6 +148121,7 @@ local-zone: "ofpagrfix.in" NXDOMAIN
 local-zone: "ofphxmkvkpdro.site" NXDOMAIN
 local-zone: "ofppahlkiz.com" NXDOMAIN
 local-zone: "ofrstjhhkbfsk.space" NXDOMAIN
+local-zone: "oftlwkbgxibrg.online" NXDOMAIN
 local-zone: "oftmnsrnhkmtu.site" NXDOMAIN
 local-zone: "oftoggsfu.in" NXDOMAIN
 local-zone: "oftwxfnfhfjdy.site" NXDOMAIN
@@ -148256,11 +148312,13 @@ local-zone: "olebcnoveqtgn.site" NXDOMAIN
 local-zone: "olechhxgjcngk.site" NXDOMAIN
 local-zone: "oleinstrays.rest" NXDOMAIN
 local-zone: "oleopapayas.cfd" NXDOMAIN
+local-zone: "olfkqyjyetlzu.space" NXDOMAIN
 local-zone: "olgusnxobcokr.online" NXDOMAIN
 local-zone: "olhuaebuicnfr.site" NXDOMAIN
 local-zone: "oliepuvizanlm.site" NXDOMAIN
 local-zone: "olineman.pro" NXDOMAIN
 local-zone: "olivedinflats.space" NXDOMAIN
+local-zone: "oljgevlhefgwi.space" NXDOMAIN
 local-zone: "ollksunixlltx.space" NXDOMAIN
 local-zone: "olmiweb.com" NXDOMAIN
 local-zone: "olmranzgvyfoy.site" NXDOMAIN
@@ -148562,6 +148620,7 @@ local-zone: "orrfphxldambu.site" NXDOMAIN
 local-zone: "orrxhawuffypn.site" NXDOMAIN
 local-zone: "orsvunkydjxsq.site" NXDOMAIN
 local-zone: "ortalgfvkithw.site" NXDOMAIN
+local-zone: "ortxdagdralhm.site" NXDOMAIN
 local-zone: "orvamgdjbijvb.space" NXDOMAIN
 local-zone: "orvietnmqxcgm.online" NXDOMAIN
 local-zone: "orwgjnudbljer.space" NXDOMAIN
@@ -148686,6 +148745,7 @@ local-zone: "ouqnsrtmguuyd.site" NXDOMAIN
 local-zone: "ouqwcglwmxymw.site" NXDOMAIN
 local-zone: "ouraidream.com" NXDOMAIN
 local-zone: "ouraxgpmmjzvb.website" NXDOMAIN
+local-zone: "ourdnpptyeedn.website" NXDOMAIN
 local-zone: "ourdzgytgdntx.site" NXDOMAIN
 local-zone: "ourselvesincompetentlearned.com" NXDOMAIN
 local-zone: "oursrestrict.com" NXDOMAIN
@@ -149510,7 +149570,6 @@ local-zone: "pilotoccasionallygarlic.com" NXDOMAIN
 local-zone: "pilotpoems.com" NXDOMAIN
 local-zone: "pilotstracking.com" NXDOMAIN
 local-zone: "pilrskqnworjg.online" NXDOMAIN
-local-zone: "pilsnutec.com" NXDOMAIN
 local-zone: "pilummearnesu.online" NXDOMAIN
 local-zone: "pimqacihydhna.site" NXDOMAIN
 local-zone: "pimqyurkdhekj.website" NXDOMAIN
@@ -149592,6 +149651,7 @@ local-zone: "pkjevvtqkxuqe.space" NXDOMAIN
 local-zone: "pkmoztgofdqqu.online" NXDOMAIN
 local-zone: "pkmyexkljzdfy.site" NXDOMAIN
 local-zone: "pknlagnbfzxoy.online" NXDOMAIN
+local-zone: "pkqngaemnkzpy.space" NXDOMAIN
 local-zone: "pkquohzukaqvsu.com" NXDOMAIN
 local-zone: "pkssnleyjwaqk.website" NXDOMAIN
 local-zone: "pktugilvkvpjk.online" NXDOMAIN
@@ -150193,6 +150253,7 @@ local-zone: "pronunciationpreservation.com" NXDOMAIN
 local-zone: "propellerads.com" NXDOMAIN
 local-zone: "propellerads.tech" NXDOMAIN
 local-zone: "propellerclick.com" NXDOMAIN
+local-zone: "propersbacalao.rest" NXDOMAIN
 local-zone: "propertyofnews.com" NXDOMAIN
 local-zone: "propertyswordmuttering.com" NXDOMAIN
 local-zone: "propgoservice.com" NXDOMAIN
@@ -150838,7 +150899,6 @@ local-zone: "qkanfsgnbtoee.site" NXDOMAIN
 local-zone: "qkcpsxtrgslxy.online" NXDOMAIN
 local-zone: "qkcrfylskdedo.website" NXDOMAIN
 local-zone: "qkdfixuszyxjs.space" NXDOMAIN
-local-zone: "qkdleoztdywkcn.com" NXDOMAIN
 local-zone: "qkgoahutyimrf.site" NXDOMAIN
 local-zone: "qkhjkrloaamgb.site" NXDOMAIN
 local-zone: "qkknhauolovpr.site" NXDOMAIN
@@ -151239,6 +151299,7 @@ local-zone: "qxummanifgrjp.site" NXDOMAIN
 local-zone: "qxyvvfwjiqonx.online" NXDOMAIN
 local-zone: "qyatbxovmbznu.website" NXDOMAIN
 local-zone: "qybratedbxyac.online" NXDOMAIN
+local-zone: "qycjqjwfjohpo.site" NXDOMAIN
 local-zone: "qyeavpkdevzzc.site" NXDOMAIN
 local-zone: "qyfkhibpaggzg.space" NXDOMAIN
 local-zone: "qyilwubonplyd.website" NXDOMAIN
@@ -151704,6 +151765,7 @@ local-zone: "relishsupportive.com" NXDOMAIN
 local-zone: "reljmonrmipxw.space" NXDOMAIN
 local-zone: "rellsagesamerence.com" NXDOMAIN
 local-zone: "relodgecanasta.cfd" NXDOMAIN
+local-zone: "relotexuviae.cfd" NXDOMAIN
 local-zone: "reluctancegenetic.com" NXDOMAIN
 local-zone: "reluctantlyaluminiumput.com" NXDOMAIN
 local-zone: "remaininghopefully.com" NXDOMAIN
@@ -151905,6 +151967,7 @@ local-zone: "rgcrujxhczoce.site" NXDOMAIN
 local-zone: "rgefifgiyepcz.online" NXDOMAIN
 local-zone: "rgemgnxejsmrt.online" NXDOMAIN
 local-zone: "rgfawwiupzdho.site" NXDOMAIN
+local-zone: "rgfyyhklqachv.site" NXDOMAIN
 local-zone: "rggctiphxzoco.space" NXDOMAIN
 local-zone: "rggzaqizlixgs.space" NXDOMAIN
 local-zone: "rgjpcezrdyhuq.website" NXDOMAIN
@@ -152448,6 +152511,7 @@ local-zone: "rummagebowlingacheless.com" NXDOMAIN
 local-zone: "rummyaffiliates.com" NXDOMAIN
 local-zone: "rumouruprising.com" NXDOMAIN
 local-zone: "rumsroots.com" NXDOMAIN
+local-zone: "rumsveiners.click" NXDOMAIN
 local-zone: "rumtgbtbgtixo.site" NXDOMAIN
 local-zone: "run-syndicate.com" NXDOMAIN
 local-zone: "runative.com" NXDOMAIN
@@ -153121,6 +153185,7 @@ local-zone: "sfjwwywgeyoak.website" NXDOMAIN
 local-zone: "sfjynmfvwpaja.space" NXDOMAIN
 local-zone: "sfkxerdhuohwt.website" NXDOMAIN
 local-zone: "sflcvbxgpgayq.website" NXDOMAIN
+local-zone: "sfmpvdxoblzxp.site" NXDOMAIN
 local-zone: "sfnfbubdzlfdm.online" NXDOMAIN
 local-zone: "sfnqwdczblgnt.online" NXDOMAIN
 local-zone: "sfnslwvfjjder.space" NXDOMAIN
@@ -154099,6 +154164,7 @@ local-zone: "staupsoaksy.net" NXDOMAIN
 local-zone: "stayerbranle.com" NXDOMAIN
 local-zone: "stayrarelycontract.com" NXDOMAIN
 local-zone: "staysafeonlinetoday.com" NXDOMAIN
+local-zone: "stazorygrvoz.com" NXDOMAIN
 local-zone: "stbdktrfpkjsl.online" NXDOMAIN
 local-zone: "stdirection.com" NXDOMAIN
 local-zone: "steadycoast.biz" NXDOMAIN
@@ -154149,6 +154215,7 @@ local-zone: "stipesmidship.click" NXDOMAIN
 local-zone: "stjkcxsematcz.online" NXDOMAIN
 local-zone: "stjmnallynran.online" NXDOMAIN
 local-zone: "stklvezvixdld.space" NXDOMAIN
+local-zone: "stmmctlybutcx.site" NXDOMAIN
 local-zone: "stnvcwfmhyoqg.online" NXDOMAIN
 local-zone: "stoajotdjrzyr.site" NXDOMAIN
 local-zone: "stoampaliy.net" NXDOMAIN
@@ -154722,6 +154789,8 @@ local-zone: "tavgvouyakozy.website" NXDOMAIN
 local-zone: "tavlomikyionr.website" NXDOMAIN
 local-zone: "tavryuhcshdsr.website" NXDOMAIN
 local-zone: "tawsedbishops.cfd" NXDOMAIN
+local-zone: "tawxetolpu.com" NXDOMAIN
+local-zone: "taxadkyrgfdns.site" NXDOMAIN
 local-zone: "taxaffections.com" NXDOMAIN
 local-zone: "taxdifferenceinvestor.com" NXDOMAIN
 local-zone: "taxissunroom.com" NXDOMAIN
@@ -154778,6 +154847,7 @@ local-zone: "tcpcharms.com" NXDOMAIN
 local-zone: "tcpglvrgiaezc.website" NXDOMAIN
 local-zone: "tcsqcikxilqfq.site" NXDOMAIN
 local-zone: "tcsqvqblsbsbl.online" NXDOMAIN
+local-zone: "tcstxkpvhvsjy.space" NXDOMAIN
 local-zone: "tctepwisejwvc.site" NXDOMAIN
 local-zone: "tcufahfu.com" NXDOMAIN
 local-zone: "tcwubebhggddq.space" NXDOMAIN
@@ -155134,6 +155204,7 @@ local-zone: "tipzxdvzaducw.site" NXDOMAIN
 local-zone: "tiqckevuqav.in" NXDOMAIN
 local-zone: "tiredamazingly.com" NXDOMAIN
 local-zone: "tiresomesolemnly.com" NXDOMAIN
+local-zone: "tirwitbayish.click" NXDOMAIN
 local-zone: "titanads1.com" NXDOMAIN
 local-zone: "titanads2.com" NXDOMAIN
 local-zone: "titanads3.com" NXDOMAIN
@@ -155285,7 +155356,6 @@ local-zone: "tnnahkwdogzen.website" NXDOMAIN
 local-zone: "tnnfecqadqzck.online" NXDOMAIN
 local-zone: "tnnpnhigewrcl.site" NXDOMAIN
 local-zone: "tnnugxbvcszsn.site" NXDOMAIN
-local-zone: "tnrbbprsbikudv.com" NXDOMAIN
 local-zone: "tnrlowinajjgu.site" NXDOMAIN
 local-zone: "tnsgzlbrotxir.store" NXDOMAIN
 local-zone: "tnsmagazfzbar.site" NXDOMAIN
@@ -155308,6 +155378,7 @@ local-zone: "toddlecausebeeper.com" NXDOMAIN
 local-zone: "todopick.com" NXDOMAIN
 local-zone: "toesgrill.com" NXDOMAIN
 local-zone: "toffeeemulation.com" NXDOMAIN
+local-zone: "togmevfvodxln.online" NXDOMAIN
 local-zone: "tognrhqgiyaja.online" NXDOMAIN
 local-zone: "togotosleepbutju.com" NXDOMAIN
 local-zone: "togvnrchpuflt.site" NXDOMAIN
@@ -155407,6 +155478,7 @@ local-zone: "toucanmaple.pro" NXDOMAIN
 local-zone: "touchstronglymuseum.com" NXDOMAIN
 local-zone: "touristbaconwrath.com" NXDOMAIN
 local-zone: "tournamentnoble.com" NXDOMAIN
+local-zone: "tousesabbr.cyou" NXDOMAIN
 local-zone: "tousingazotous.qpon" NXDOMAIN
 local-zone: "touslescrolar.rest" NXDOMAIN
 local-zone: "towablebowles.cfd" NXDOMAIN
@@ -155532,6 +155604,7 @@ local-zone: "trailwind.pro" NXDOMAIN
 local-zone: "trainerunpleasantrite.com" NXDOMAIN
 local-zone: "trainsfamiliarhelm.com" NXDOMAIN
 local-zone: "traitorpretextherein.com" NXDOMAIN
+local-zone: "traizhbcacgye.com" NXDOMAIN
 local-zone: "trakaff.net" NXDOMAIN
 local-zone: "traktortds.com" NXDOMAIN
 local-zone: "trampcontaining.com" NXDOMAIN
@@ -156019,6 +156092,7 @@ local-zone: "uapkagxacexij.online" NXDOMAIN
 local-zone: "uaqiwadxmsniz.online" NXDOMAIN
 local-zone: "uaqlouxekvcly.online" NXDOMAIN
 local-zone: "uaqngxxyfmzen.online" NXDOMAIN
+local-zone: "uaqwncrmgsyvw.online" NXDOMAIN
 local-zone: "uarlonjzgxvlb.site" NXDOMAIN
 local-zone: "uarpzajluulqp.online" NXDOMAIN
 local-zone: "uashiiaofghzv.space" NXDOMAIN
@@ -156195,6 +156269,7 @@ local-zone: "uhdlbvtikywgo.website" NXDOMAIN
 local-zone: "uhdokoq5ocmk.com" NXDOMAIN
 local-zone: "uhdwoycyionrz.space" NXDOMAIN
 local-zone: "uhedsplo.com" NXDOMAIN
+local-zone: "uhefnsxdalxqc.space" NXDOMAIN
 local-zone: "uhfdsplo.com" NXDOMAIN
 local-zone: "uhfydnwcpafcs.space" NXDOMAIN
 local-zone: "uhhhhvyezikfh.space" NXDOMAIN
@@ -156856,6 +156931,7 @@ local-zone: "uxbdiplshkupo.online" NXDOMAIN
 local-zone: "uxbxhsetuyykf.space" NXDOMAIN
 local-zone: "uxcjzhltqcgxy.space" NXDOMAIN
 local-zone: "uxdwaeiceelyu.site" NXDOMAIN
+local-zone: "uxekxnyxvsltm.site" NXDOMAIN
 local-zone: "uxerwhlrkkhsb.site" NXDOMAIN
 local-zone: "uxeuktpbypkxz.space" NXDOMAIN
 local-zone: "uxevhnhwanwgg.site" NXDOMAIN
@@ -156958,6 +157034,7 @@ local-zone: "vainanalyst.com" NXDOMAIN
 local-zone: "vainfulkmole.com" NXDOMAIN
 local-zone: "vak345.com" NXDOMAIN
 local-zone: "vakesskiaxvho.online" NXDOMAIN
+local-zone: "vaklbqqlxovoo.website" NXDOMAIN
 local-zone: "valemedia.net" NXDOMAIN
 local-zone: "valetturbulentwonderfully.com" NXDOMAIN
 local-zone: "valexnikitdlg.site" NXDOMAIN
@@ -156983,6 +157060,7 @@ local-zone: "vanillanegotiationitem.com" NXDOMAIN
 local-zone: "vanishedfragranceracial.com" NXDOMAIN
 local-zone: "vapedia.com" NXDOMAIN
 local-zone: "vapesbro.com" NXDOMAIN
+local-zone: "vapkrseyeerkk.online" NXDOMAIN
 local-zone: "vaplsncgeszec.site" NXDOMAIN
 local-zone: "vapourdifferenceszealot.com" NXDOMAIN
 local-zone: "vaqetroicqqfz.space" NXDOMAIN
@@ -157611,6 +157689,7 @@ local-zone: "vstixgqbvxdlq.site" NXDOMAIN
 local-zone: "vstwm.com" NXDOMAIN
 local-zone: "vsyvgvqylxxpk.site" NXDOMAIN
 local-zone: "vsyvkhtnuhqsr.space" NXDOMAIN
+local-zone: "vszgkfnpitrwh.website" NXDOMAIN
 local-zone: "vsznyyhrbezhg.online" NXDOMAIN
 local-zone: "vszuuzhowtqtz.site" NXDOMAIN
 local-zone: "vszwvgcrpqvks.website" NXDOMAIN
@@ -157672,6 +157751,7 @@ local-zone: "vutyilceqbbdd.online" NXDOMAIN
 local-zone: "vuwgityuhrcvf.online" NXDOMAIN
 local-zone: "vuwrjobyhwbjn.site" NXDOMAIN
 local-zone: "vuwvqbupjacru.site" NXDOMAIN
+local-zone: "vuxapydtkvmap.space" NXDOMAIN
 local-zone: "vuyjemuxrfesj.online" NXDOMAIN
 local-zone: "vuzbtzhchzlfa.site" NXDOMAIN
 local-zone: "vuzfmaofzw.in" NXDOMAIN
@@ -157957,6 +158037,8 @@ local-zone: "wbkvaqjukrhqo.site" NXDOMAIN
 local-zone: "wbmuakyzdpylq.website" NXDOMAIN
 local-zone: "wbnidphydrpkz.site" NXDOMAIN
 local-zone: "wboptim.online" NXDOMAIN
+local-zone: "wbozvzrxmckqb.site" NXDOMAIN
+local-zone: "wbraclbnodfxz.website" NXDOMAIN
 local-zone: "wbrqykwbeazwn.space" NXDOMAIN
 local-zone: "wbrydaxaadrtl.website" NXDOMAIN
 local-zone: "wbscyctyiiold.space" NXDOMAIN
@@ -158018,6 +158100,7 @@ local-zone: "wdhmuogajihlw.site" NXDOMAIN
 local-zone: "wdiylvapyzygy.website" NXDOMAIN
 local-zone: "wdjpyrldiqgwe.online" NXDOMAIN
 local-zone: "wdjtyigmvcgtx.space" NXDOMAIN
+local-zone: "wdkbxmkwnakiv.site" NXDOMAIN
 local-zone: "wdlkmflaisegx.site" NXDOMAIN
 local-zone: "wdmxcvomjemtv.website" NXDOMAIN
 local-zone: "wdnnruzsuaekn.site" NXDOMAIN
@@ -158275,6 +158358,7 @@ local-zone: "whwdxzadairoq.website" NXDOMAIN
 local-zone: "whwjtiiafilpu.space" NXDOMAIN
 local-zone: "whwpeioudyjuu.space" NXDOMAIN
 local-zone: "whxoazhpcebxb.site" NXDOMAIN
+local-zone: "whxzevdbtvvyw.online" NXDOMAIN
 local-zone: "whywolveshowl.com" NXDOMAIN
 local-zone: "whzcfgbrzaljw.site" NXDOMAIN
 local-zone: "whztzugqxuedt.space" NXDOMAIN
@@ -158425,6 +158509,7 @@ local-zone: "wkzmfbrbxstzq.space" NXDOMAIN
 local-zone: "wlalwoxhwfprp.site" NXDOMAIN
 local-zone: "wlbsrcojwcrzo.site" NXDOMAIN
 local-zone: "wlbtmipdhzmvq.site" NXDOMAIN
+local-zone: "wlchsnmjencde.site" NXDOMAIN
 local-zone: "wldyhwenmkmcv.website" NXDOMAIN
 local-zone: "wlepcrngxyydo.website" NXDOMAIN
 local-zone: "wlfmddrbvkocw.site" NXDOMAIN
@@ -158824,6 +158909,7 @@ local-zone: "wwfictxcxfioz.website" NXDOMAIN
 local-zone: "wwfmjmjqucuri.website" NXDOMAIN
 local-zone: "wwija.com" NXDOMAIN
 local-zone: "wwiqkslmdcisz.site" NXDOMAIN
+local-zone: "wwlicbnnjxhao.space" NXDOMAIN
 local-zone: "wwmvemdbbdsgm.site" NXDOMAIN
 local-zone: "wwnsbcmmcaeqe.website" NXDOMAIN
 local-zone: "wwoujxaxvklvk.online" NXDOMAIN
@@ -159337,6 +159423,7 @@ local-zone: "xpmgokvhhjoty.site" NXDOMAIN
 local-zone: "xpneafdatgdgi.space" NXDOMAIN
 local-zone: "xpnkjhpxrgorq.website" NXDOMAIN
 local-zone: "xpollo.com" NXDOMAIN
+local-zone: "xpowupdm.in" NXDOMAIN
 local-zone: "xppx1662.xyz" NXDOMAIN
 local-zone: "xpriwfyaccjvb.space" NXDOMAIN
 local-zone: "xptcmnqlaxsox.website" NXDOMAIN
@@ -160047,6 +160134,7 @@ local-zone: "ynzziedpiyeyy.space" NXDOMAIN
 local-zone: "yoads.net" NXDOMAIN
 local-zone: "yoahwdxspvxwq.online" NXDOMAIN
 local-zone: "yoakvfsevimfo.site" NXDOMAIN
+local-zone: "yoarfbdhpagoc.online" NXDOMAIN
 local-zone: "yobokprnqwhds.site" NXDOMAIN
 local-zone: "yobrfvmtaqrxe.website" NXDOMAIN
 local-zone: "yobyshbpomomy.space" NXDOMAIN
@@ -160305,6 +160393,7 @@ local-zone: "ywwmctudgcdoa.site" NXDOMAIN
 local-zone: "ywxbnfnsjsnyj.site" NXDOMAIN
 local-zone: "ywygrtyblmaxe.site" NXDOMAIN
 local-zone: "ywzyhljazdsrx.space" NXDOMAIN
+local-zone: "yxaspbdvgcvlu.website" NXDOMAIN
 local-zone: "yxbzyppfgrhze.site" NXDOMAIN
 local-zone: "yxcruyhkddqkn.site" NXDOMAIN
 local-zone: "yxeawgomuxnix.space" NXDOMAIN
@@ -160350,6 +160439,7 @@ local-zone: "yyxaooxwjxofv.space" NXDOMAIN
 local-zone: "yyxjwgyzltmkf.site" NXDOMAIN
 local-zone: "yyxnoegkqkavu.space" NXDOMAIN
 local-zone: "yyyyvulnhyiur.online" NXDOMAIN
+local-zone: "yyzjzxtpuwzhm.online" NXDOMAIN
 local-zone: "yzakbtwgnvbpg.site" NXDOMAIN
 local-zone: "yzatnnirsbyiq.space" NXDOMAIN
 local-zone: "yzbetezaitzew.online" NXDOMAIN
@@ -160422,6 +160512,7 @@ local-zone: "zawveckoocywd.online" NXDOMAIN
 local-zone: "zaxxigefrdixn.online" NXDOMAIN
 local-zone: "zayvqbcqlwmpe.site" NXDOMAIN
 local-zone: "zazcbjgbnlcei.site" NXDOMAIN
+local-zone: "zbaukwruxrkyf.online" NXDOMAIN
 local-zone: "zbbuttbhoybvc.space" NXDOMAIN
 local-zone: "zbcnfjuttikis.online" NXDOMAIN
 local-zone: "zbevofrechbto.space" NXDOMAIN
@@ -160620,6 +160711,7 @@ local-zone: "ziekvasufucub.website" NXDOMAIN
 local-zone: "ziepafulsrjgk.website" NXDOMAIN
 local-zone: "zifhzpxothccj.site" NXDOMAIN
 local-zone: "ziipgrpkhbigq.space" NXDOMAIN
+local-zone: "zijrcyjaraxz.in" NXDOMAIN
 local-zone: "zikqbfbgczdnl.online" NXDOMAIN
 local-zone: "zilliondisfigureboldly.com" NXDOMAIN
 local-zone: "ziltgtqmrrhwi.space" NXDOMAIN
@@ -160725,6 +160817,7 @@ local-zone: "zlkqqcikwnggq.online" NXDOMAIN
 local-zone: "zlnzioxqvzfxp.store" NXDOMAIN
 local-zone: "zlqanhqrtjair.website" NXDOMAIN
 local-zone: "zlrwxkrwslawu.online" NXDOMAIN
+local-zone: "zltffvowlssav.com" NXDOMAIN
 local-zone: "zlx.com.br" NXDOMAIN
 local-zone: "zlxygrhsimexp.online" NXDOMAIN
 local-zone: "zlyyboiullypt.online" NXDOMAIN
@@ -163925,6 +164018,8 @@ local-zone: "rnzmwexic.com" NXDOMAIN
 local-zone: "cfq892pkj.com" NXDOMAIN
 local-zone: "p7kgoxrho.com" NXDOMAIN
 local-zone: "ehkyqsuth.com" NXDOMAIN
+local-zone: "3yj762zel0.com" NXDOMAIN
+local-zone: "ii632z81q4.com" NXDOMAIN
 local-zone: "ycrzo5n1vj.com" NXDOMAIN
 local-zone: "2q09zlupl7.com" NXDOMAIN
 local-zone: "wityd3uuym.com" NXDOMAIN
@@ -169441,6 +169536,7 @@ local-zone: "glisteningguide.com" NXDOMAIN
 local-zone: "glisteningsign.com" NXDOMAIN
 local-zone: "glitteringbrook.com" NXDOMAIN
 local-zone: "globalorders.net" NXDOMAIN
+local-zone: "globeaqua.com" NXDOMAIN
 local-zone: "gloomyseason.com" NXDOMAIN
 local-zone: "gloriousbeef.com" NXDOMAIN
 local-zone: "glowingmeadow.com" NXDOMAIN
@@ -170537,6 +170633,7 @@ local-zone: "shydinosaurs.com" NXDOMAIN
 local-zone: "sicksmash.com" NXDOMAIN
 local-zone: "siderain.com" NXDOMAIN
 local-zone: "sidetrades.com" NXDOMAIN
+local-zone: "sigmawizard.com" NXDOMAIN
 local-zone: "signalartists.com" NXDOMAIN
 local-zone: "signalszone.com" NXDOMAIN
 local-zone: "signaturepod.com" NXDOMAIN
@@ -170646,6 +170743,7 @@ local-zone: "soulfreedom.net" NXDOMAIN
 local-zone: "soundmachine.net" NXDOMAIN
 local-zone: "soundmuseums.com" NXDOMAIN
 local-zone: "soundstocking.com" NXDOMAIN
+local-zone: "souptasting.com" NXDOMAIN
 local-zone: "sourcecodeapp.com" NXDOMAIN
 local-zone: "sourceoak.com" NXDOMAIN
 local-zone: "sowlettuce.com" NXDOMAIN
@@ -170669,6 +170767,7 @@ local-zone: "spicevikings.com" NXDOMAIN
 local-zone: "spicyframes.com" NXDOMAIN
 local-zone: "spiffymachine.com" NXDOMAIN
 local-zone: "spirebaboon.com" NXDOMAIN
+local-zone: "spiredevelop.com" NXDOMAIN
 local-zone: "spitefulriver.com" NXDOMAIN
 local-zone: "spliceclub.com" NXDOMAIN
 local-zone: "spookyexchange.com" NXDOMAIN
@@ -170676,6 +170775,7 @@ local-zone: "spookyskate.com" NXDOMAIN
 local-zone: "spookysleet.com" NXDOMAIN
 local-zone: "spookystitch.com" NXDOMAIN
 local-zone: "spoonballoon.com" NXDOMAIN
+local-zone: "spoonfulzine.com" NXDOMAIN
 local-zone: "spoonsilk.com" NXDOMAIN
 local-zone: "sportsclubstat.com" NXDOMAIN
 local-zone: "sportsnearby.com" NXDOMAIN
@@ -170969,6 +171069,7 @@ local-zone: "truckstomatoes.com" NXDOMAIN
 local-zone: "truculentrate.com" NXDOMAIN
 local-zone: "truebackpack.com" NXDOMAIN
 local-zone: "truejasmine.com" NXDOMAIN
+local-zone: "truescuba.com" NXDOMAIN
 local-zone: "trustmodule.com" NXDOMAIN
 local-zone: "tumbleicicle.com" NXDOMAIN
 local-zone: "tuneupcoffee.com" NXDOMAIN
@@ -172364,6 +172465,7 @@ local-zone: "stats.bryancollins.com" NXDOMAIN
 local-zone: "stats.curds.io" NXDOMAIN
 local-zone: "stats.edicy.com" NXDOMAIN
 local-zone: "stats.esecured.net" NXDOMAIN
+local-zone: "stats.ext.v35.us" NXDOMAIN
 local-zone: "stats.flixhq.live" NXDOMAIN
 local-zone: "stats.gifs.com" NXDOMAIN
 local-zone: "stats.itweb.co.za" NXDOMAIN
@@ -175842,22 +175944,17 @@ local-zone: "bdad.123pan.cn" NXDOMAIN
 local-zone: "4strokemedia.com" NXDOMAIN
 local-zone: "alipromo.com" NXDOMAIN
 local-zone: "alitems.com" NXDOMAIN
-local-zone: "biaofopdakxok.space" NXDOMAIN
-local-zone: "bopwraegbxkbo.website" NXDOMAIN
 local-zone: "buyeasy.by" NXDOMAIN
-local-zone: "dqcikjhmmppxj.website" NXDOMAIN
 local-zone: "imasdk.googleapis.com" NXDOMAIN
+local-zone: "ipctwefbgpiqk.online" NXDOMAIN
+local-zone: "kasrzkhmtdnaw.online" NXDOMAIN
 local-zone: "loadercdn.com" NXDOMAIN
 local-zone: "monetag.com" NXDOMAIN
 local-zone: "ojrq.net" NXDOMAIN
-local-zone: "ortxdagdralhm.site" NXDOMAIN
 local-zone: "redirectingat.com" NXDOMAIN
 local-zone: "rubiconproject.com" NXDOMAIN
 local-zone: "totaladblock.com" NXDOMAIN
-local-zone: "vuxapydtkvmap.space" NXDOMAIN
-local-zone: "wbraclbnodfxz.website" NXDOMAIN
 local-zone: "wpnrtnmrewunrtok.xyz" NXDOMAIN
-local-zone: "yxaspbdvgcvlu.website" NXDOMAIN
 local-zone: "srv.tunefindforfans.com" NXDOMAIN
 local-zone: "smartclip.com" NXDOMAIN
 local-zone: "api-mf1.meta.ndmdhs.com" NXDOMAIN
@@ -176193,6 +176290,7 @@ local-zone: "tag.aticdn.net" NXDOMAIN
 local-zone: "tracking.magnetmail.net" NXDOMAIN
 local-zone: "try.abtasty.com" NXDOMAIN
 local-zone: "uim.tifbs.net" NXDOMAIN
+local-zone: "webstats.ghostbuster.ai" NXDOMAIN
 local-zone: "pv.sohu.com" NXDOMAIN
 local-zone: "za.zdn.vn" NXDOMAIN
 local-zone: "1rer.hummel.net" NXDOMAIN
@@ -181970,6 +182068,7 @@ local-zone: "insights.mtv.a2d.tv" NXDOMAIN
 local-zone: "logger.omio.com" NXDOMAIN
 local-zone: "logs.kaya.delfi.ee" NXDOMAIN
 local-zone: "stat.mtv3.fi" NXDOMAIN
+local-zone: "stats.eprice.fi" NXDOMAIN
 local-zone: "stats.fonecta.fi" NXDOMAIN
 local-zone: "bravo.israelweather.co.il" NXDOMAIN
 local-zone: "cellstats.mako.co.il" NXDOMAIN
@@ -185143,6 +185242,7 @@ local-zone: "icoffeecloud.com" NXDOMAIN
 local-zone: "iconworkshop.cn" NXDOMAIN
 local-zone: "icreate-campaign.com" NXDOMAIN
 local-zone: "push.ictsd.org" NXDOMAIN
+local-zone: "host.heck.id.vn" NXDOMAIN
 local-zone: "vip.id528.com" NXDOMAIN
 local-zone: "ideng.com" NXDOMAIN
 local-zone: "cmp.idg.pl" NXDOMAIN
@@ -186479,6 +186579,7 @@ local-zone: "olgtex.com" NXDOMAIN
 local-zone: "olmvkq.cn" NXDOMAIN
 local-zone: "tpp.om-stock.com" NXDOMAIN
 local-zone: "omkt.co" NXDOMAIN
+local-zone: "omnirbx.cc" NXDOMAIN
 local-zone: "m.omztf.cn" NXDOMAIN
 local-zone: "on-push.com" NXDOMAIN
 local-zone: "on24-webinars.co.uk" NXDOMAIN
@@ -186501,6 +186602,7 @@ local-zone: "fpbcode.onlinedown.net" NXDOMAIN
 local-zone: "forspeed.onlinedown.net" NXDOMAIN
 local-zone: "onlinepbx.ru" NXDOMAIN
 local-zone: "cookiemanager.onm.de" NXDOMAIN
+local-zone: "onmobile.co.za" NXDOMAIN
 local-zone: "oomyv.com" NXDOMAIN
 local-zone: "ooniu.com" NXDOMAIN
 local-zone: "open-adx.com" NXDOMAIN
@@ -187102,6 +187204,7 @@ local-zone: "ravelin.click" NXDOMAIN
 local-zone: "eventv1.leidong.rayenergytech.com" NXDOMAIN
 local-zone: "razao.pt" NXDOMAIN
 local-zone: "rbxshade.com" NXDOMAIN
+local-zone: "rbxtool.me" NXDOMAIN
 local-zone: "m.rcaiu.com" NXDOMAIN
 local-zone: "qm.rcaiv.com" NXDOMAIN
 local-zone: "d.rcmd.jp" NXDOMAIN
@@ -187596,6 +187699,7 @@ local-zone: "pass1.soogif.com" NXDOMAIN
 local-zone: "pass2.soogif.com" NXDOMAIN
 local-zone: "a.soonyou123.com" NXDOMAIN
 local-zone: "js.soonyou123.com" NXDOMAIN
+local-zone: "sooyun-hongkong.com.cn" NXDOMAIN
 local-zone: "sophi.io" NXDOMAIN
 local-zone: "de.soquair.com" NXDOMAIN
 local-zone: "soska.us" NXDOMAIN
@@ -196785,6 +196889,7 @@ local-zone: "matomo.cuisineactuelle.fr" NXDOMAIN
 local-zone: "matomo.cuisineaz.com" NXDOMAIN
 local-zone: "agent-telemetry.charter-prod.hosted.cujo.io" NXDOMAIN
 local-zone: "sgtm.cultbeauty.com" NXDOMAIN
+local-zone: "trk.cultura.com" NXDOMAIN
 local-zone: "matomo.cloud.culture.fr" NXDOMAIN
 local-zone: "analytics.culturearchive.net" NXDOMAIN
 local-zone: "analytics-staging.cumomey.com" NXDOMAIN
@@ -200086,7 +200191,6 @@ local-zone: "copilot-telemetry-service.mercedes-benz.ghe.com" NXDOMAIN
 local-zone: "copilot-telemetry-service.norges-automobil-forbund.ghe.com" NXDOMAIN
 local-zone: "copilot-telemetry-service.raiffeisen.ghe.com" NXDOMAIN
 local-zone: "copilot-telemetry-service.ssi-schaefer.ghe.com" NXDOMAIN
-local-zone: "webstats.ghostbuster.ai" NXDOMAIN
 local-zone: "analytics.ghostland.at" NXDOMAIN
 local-zone: "cdn.ghostmonitor.com" NXDOMAIN
 local-zone: "metrics.ghostsoldier.movie" NXDOMAIN
@@ -202877,6 +202981,7 @@ local-zone: "ads.islamqa.info" NXDOMAIN
 local-zone: "otel-collector.island.io" NXDOMAIN
 local-zone: "otel-collector-eu-central-1.island.io" NXDOMAIN
 local-zone: "stats.ismyswitchpatched.com" NXDOMAIN
+local-zone: "log-mva.isnssdk.com" NXDOMAIN
 local-zone: "matomo.iso-gruppe.com" NXDOMAIN
 local-zone: "matomo.isof.se" NXDOMAIN
 local-zone: "adserver.isokolka.eu" NXDOMAIN
@@ -208187,6 +208292,7 @@ local-zone: "data.print24.com" NXDOMAIN
 local-zone: "sst.printabout.it" NXDOMAIN
 local-zone: "sst.printabout.nl" NXDOMAIN
 local-zone: "log.printboxteam.com" NXDOMAIN
+local-zone: "sstrk.printemps.com" NXDOMAIN
 local-zone: "analytics.printfoursouls.com" NXDOMAIN
 local-zone: "analytics.printful.com" NXDOMAIN
 local-zone: "gtmss.printler.com" NXDOMAIN
@@ -213517,7 +213623,6 @@ local-zone: "analytic.v-factory.com" NXDOMAIN
 local-zone: "log.v-videoapp.com" NXDOMAIN
 local-zone: "luckshow.v1.cn" NXDOMAIN
 local-zone: "analytics.v1p.ai" NXDOMAIN
-local-zone: "stats.ext.v35.us" NXDOMAIN
 local-zone: "ads.v3mh.com" NXDOMAIN
 local-zone: "ad.ssp.v4c.ru" NXDOMAIN
 local-zone: "analytics.vaadin.com" NXDOMAIN
@@ -217338,6 +217443,7 @@ local-zone: "adservings.ru" NXDOMAIN
 local-zone: "adset.pro" NXDOMAIN
 local-zone: "adsexo.com" NXDOMAIN
 local-zone: "adseye.com" NXDOMAIN
+local-zone: "adsfac.eu" NXDOMAIN
 local-zone: "adsfall.com" NXDOMAIN
 local-zone: "adsforindians.com" NXDOMAIN
 local-zone: "adsgarden.com" NXDOMAIN
@@ -218242,6 +218348,7 @@ local-zone: "appcent.vn" NXDOMAIN
 local-zone: "apphack.online" NXDOMAIN
 local-zone: "appimmobilier.com" NXDOMAIN
 local-zone: "appkee.cz" NXDOMAIN
+local-zone: "apple13.tattoo" NXDOMAIN
 local-zone: "applesarmy.com" NXDOMAIN
 local-zone: "applestoreparis.fr" NXDOMAIN
 local-zone: "appleupdt.com" NXDOMAIN
@@ -221611,6 +221718,7 @@ local-zone: "e-mediabiz.com" NXDOMAIN
 local-zone: "e-medsbuy.com" NXDOMAIN
 local-zone: "e-place.ru" NXDOMAIN
 local-zone: "e-serviceparts.info" NXDOMAIN
+local-zone: "e-tabs.com" NXDOMAIN
 local-zone: "e-taekwang.com" NXDOMAIN
 local-zone: "e-varnava.ru" NXDOMAIN
 local-zone: "e-vignette.cz" NXDOMAIN
@@ -227430,6 +227538,7 @@ local-zone: "ouimet.biz" NXDOMAIN
 local-zone: "oumoshomp.xyz" NXDOMAIN
 local-zone: "ouoyui.win" NXDOMAIN
 local-zone: "ouraltis.de" NXDOMAIN
+local-zone: "ourdream.ai" NXDOMAIN
 local-zone: "ourl.cn" NXDOMAIN
 local-zone: "ourtoolbar.com" NXDOMAIN
 local-zone: "out-there-media.com" NXDOMAIN
@@ -229671,6 +229780,7 @@ local-zone: "tamedhoydens.com" NXDOMAIN
 local-zone: "tamirkitan.com" NXDOMAIN
 local-zone: "tamuvip.fun" NXDOMAIN
 local-zone: "tanecarbora.cfd" NXDOMAIN
+local-zone: "tanetzc.com" NXDOMAIN
 local-zone: "taniezakupy.pl" NXDOMAIN
 local-zone: "tankertoxymora.com" NXDOMAIN
 local-zone: "tanmono.com" NXDOMAIN
